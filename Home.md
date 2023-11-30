@@ -1,0 +1,11 @@
+## Welcome to the Main-Website wiki!
+
+Welcome to the TPHxSRMIST Main Website! This wiki is designed to guide future teams through the technical aspects of maintaining and updating our website.
+
+## Purpose of the Website
+
+Our website serves as the central hub for TPHxSRMIST, providing information, resources, and updates for students, faculty, and visitors.
+
+## High-level Architecture
+
+The website is built using Next.js & TypeScript, incorporating TailwindCSS. The content is managed through Sanity CMS, ensuring easy data updates.
