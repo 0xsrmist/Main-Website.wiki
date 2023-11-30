@@ -8,4 +8,4 @@ Our website serves as the central hub for TPHxSRMIST, providing information, res
 
 ## High-level Architecture
 
-The website is built using Next.js & TypeScript, incorporating TailwindCSS. The content is managed through Sanity CMS, ensuring easy data updates.
+The website is built using [Next.js](https://nextjs.org/) & TypeScript, incorporating TailwindCSS. The content is managed through Sanity CMS, ensuring easy data updates.
